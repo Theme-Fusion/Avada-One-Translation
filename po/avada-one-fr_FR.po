@@ -13351,11 +13351,11 @@ msgstr "Contrôle l'état de publication du conteneur.  Si Brouillon est sélect
 
 #. translators: "Regenerate Thumbnails" plugin link.
 msgid "Controls the quality of the generated image sizes for every uploaded image. Ranges between 0 and 100 percent. Higher values lead to better image quality but also higher file sizes. <strong>NOTE:</strong> After changing this value, please install and run the %s plugin once."
-msgstr "Contrôle la qualité des tailles d'image générées pour chaque image téléversée. De 0 à 100 %. Des valeurs élevées améliorent la qualité d'image mais augmentent la taille des fichiers. <strong>REMARQUE :</strong> Après avoir modifié cette valeur, installez et exécutez une fois l'extension %s."
+msgstr "Contrôle la qualité des tailles d'image générées pour chaque image téléversée. De 0 à 100 %%. Des valeurs élevées améliorent la qualité d'image mais augmentent la taille des fichiers. <strong>REMARQUE :</strong> Après avoir modifié cette valeur, installez et exécutez une fois l'extension %s."
 
 #. translators: "Regenerate Thumbnails" plugin link.
 msgid "Controls the quality of the generated image sizes for every uploaded webP image. Ranges between 0 and 100 percent. Higher values lead to better image quality but also higher file sizes. <strong>NOTE:</strong> After changing this value, please install and run the %s plugin once."
-msgstr "Contrôle la qualité des tailles d'image générées pour chaque image webP téléversée. De 0 à 100 %. Des valeurs élevées améliorent la qualité d'image mais augmentent la taille des fichiers. <strong>REMARQUE :</strong> Après avoir modifié cette valeur, installez et exécutez une fois l'extension %s."
+msgstr "Contrôle la qualité des tailles d'image générées pour chaque image webP téléversée. De 0 à 100 %%. Des valeurs élevées améliorent la qualité d'image mais augmentent la taille des fichiers. <strong>REMARQUE :</strong> Après avoir modifié cette valeur, installez et exécutez une fois l'extension %s."
 
 msgid "Controls the range button background color of price filter."
 msgstr "Contrôle la couleur d'arrière-plan du bouton de plage du filtre de prix."
